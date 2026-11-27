@@ -1,0 +1,18 @@
+{
+  "price_per_hour_usd": 0.79,
+  "startup_s": 173.9,
+  "load_s": 91.571,
+  "median_generation_s": 0.647,
+  "first_asset_s": 6.095,
+  "runtime_s": 105.101,
+  "fixed_cost_per_run_usd": 0.05825,
+  "cost_per_asset_marginal_usd": 0.000142,
+  "projected_cost_per_asset_usd": {
+    "1": 0.05839,
+    "10": 0.005967,
+    "100": 0.000724,
+    "1000": 0.0002
+  },
+  "job_created_to_finished_s": 280.5,
+  "this_run_cost_usd_approx": 0.0616
+}

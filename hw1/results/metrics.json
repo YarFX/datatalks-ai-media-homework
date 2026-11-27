@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "mode": "job",
+  "started_at": "2026-11-27T12:16:30.272983+00:00",
+  "finished_at": "2026-11-27T12:18:15.374521+00:00",
+  "runtime_s": 105.101,
+  "load_s": 91.571,
+  "latency_s": {
+    "happy": 6.095,
+    "laughing": 0.647,
+    "angry": 0.645,
+    "shocked": 0.646,
+    "crying": 0.651,
+    "in-love": 0.647,
+    "thinking": 0.648,
+    "sleepy": 0.646,
+    "smug": 0.646,
+    "facepalm": 0.647
+  },
+  "median_s": 0.647,
+  "first_asset_s": 6.095,
+  "config": {
+    "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+    "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+    "character": "Lorenzo, a fluffy cream-white llama with a long neck, long curled eyelashes, a tiny tilted golden crown and a striped red-and-turquoise woven poncho; watercolor storybook illustration, soft painterly texture, sticker design, single character centered, plain white background, no text",
+    "scenes": {
+      "happy": "Lorenzo smiles widely with closed eyes, very happy.",
+      "laughing": "Lorenzo laughs out loud, head thrown back, tears of joy.",
+      "angry": "Lorenzo is furious, ears flat, stamping a hoof, cheeks puffed.",
+      "shocked": "Lorenzo is shocked, eyes wide, jaw dropped, crown slipping off.",
+      "crying": "Lorenzo cries dramatically, big tears streaming, hoof on forehead.",
+      "in-love": "Lorenzo is in love, dreamy eyes, small red hearts floating around.",
+      "thinking": "Lorenzo thinks hard, one hoof on chin, eyes looking up.",
+      "sleepy": "Lorenzo is sleepy, yawning, eyes half closed.",
+      "smug": "Lorenzo looks smug and proud, chin raised, eyes half closed, smirking.",
+      "facepalm": "Lorenzo does a facepalm with one hoof, annoyed sigh."
+    },
+    "seed": 7,
+    "width": 1024,
+    "height": 1024,
+    "num_inference_steps": 20,
+    "guidance_scale": 4.5
+  },
+  "job": {
+    "region": "eu-north1",
+    "platform": "gpu-h100-sxm",
+    "preset": "1gpu-16vcpu-200gb",
+    "billing": "preemptible"
+  },
+  "env": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "cuda": "13.0",
+    "torch": "2.13.0+cu130",
+    "diffusers": "0.39.0",
+    "peak_vram_gb": 10.94
+  },
+  "assets": [
+    "scene-01-happy.png",
+    "scene-02-laughing.png",
+    "scene-03-angry.png",
+    "scene-04-shocked.png",
+    "scene-05-crying.png",
+    "scene-06-in-love.png",
+    "scene-07-thinking.png",
+    "scene-08-sleepy.png",
+    "scene-09-smug.png",
+    "scene-10-facepalm.png"
+  ]
+}
