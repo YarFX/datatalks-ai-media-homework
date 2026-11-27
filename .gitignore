@@ -1,0 +1,19 @@
+# Secrets — this repo is PUBLIC
+.env
+**/.env
+*.pem
+*credentials*.json
+
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Large generated media and run logs (commit only selected samples)
+runs/
+outputs/
+*.safetensors
+*.ckpt
+
+.DS_Store
+.idea/
